@@ -7,7 +7,9 @@ $MAKEFUN_OUTPUT_DIR/entry.txt (fallback /output/entry.txt).
 
 import os
 
-ENTRY = "I didn't miss the deadline \u2014 I just gave it a 24-hour extension without asking anyone, including the deadline."
+# The joke: the excuse reframes missing the deadline as unilaterally granting
+# the deadline itself an extension — and the deadline was never even told.
+ENTRY = "I didn't miss the deadline \u2014 I just gave it a 24-hour extension and forgot to tell the deadline."
 
 
 def main():
